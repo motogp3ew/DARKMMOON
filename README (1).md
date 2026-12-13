@@ -53,4 +53,4 @@ Produces the final research output.
 - **Detection gaps:** presents the findings identified.
 - **Defensive report:** delivers a structured review for the researcher.
 
-*Proof of concept: synthetic data and local simulations only.*
+*Source code is private. Proof of concept using synthetic data only.*
